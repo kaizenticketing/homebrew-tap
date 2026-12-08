@@ -2,9 +2,9 @@
 class KzBeta < Formula
   desc "Command line for the Kaizen Ticketing management API"
   homepage "https://github.com/kaizenticketing/homebrew-tap"
-  url "https://artifactregistry.googleapis.com/download/v1/projects/ticketing-shared/locations/europe-west2/repositories/binaries-public/files/kz-beta:59.0.0-beta.429:kz-59.0.0-beta.429-osx-arm64.tar.gz:download?alt=media&file=kz-59.0.0-beta.429-osx-arm64.tar.gz"
-  version "59.0.0-beta.429"
-  sha256 "1f268b8fe08b4e86453363445ca7f8d80e7339526b36774116e5542e1b399859"
+  url "https://artifactregistry.googleapis.com/download/v1/projects/ticketing-shared/locations/europe-west2/repositories/binaries-public/files/kz-beta:59.0.0-beta.431:kz-59.0.0-beta.431-osx-arm64.tar.gz:download?alt=media&file=kz-59.0.0-beta.431-osx-arm64.tar.gz"
+  version "59.0.0-beta.431"
+  sha256 "60c51a4efbed7a1ace8e9c5140b4317e31d868d0b9ce78b709edaad6b60f0e70"
 
   depends_on arch: :arm64
   depends_on :macos
